@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Generation Studio",
+  "description": "An advanced web application to generate and edit images using the Gemini API, showcasing features like text-to-image, prompt-based image editing, and visual Q&A.",
+  "requestFramePermissions": []
+}
